@@ -1,0 +1,10 @@
+{
+  "name": "Homie",
+  "short_name": "Homie",
+  "description": "A cozy party room for hostellers planning New Year's together.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1E1A2E",
+  "theme_color": "#1E1A2E",
+  "icons": [{ "src": "/homie.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

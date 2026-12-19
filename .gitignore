@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+.npm/
+
+# build output
+dist/
+
+# Amplify: generated per environment, never commit
+.amplify/
+amplify_outputs*
+amplifyconfiguration*
+aws-exports.js
+
+# local env and editor files
+.env
+.env.*
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Vercel
+.vercel/
